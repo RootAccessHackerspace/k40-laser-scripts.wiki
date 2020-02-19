@@ -11,4 +11,4 @@ Current quick goals:
 - Hardware: clean & lube tracks
 - Software: Have laser relay only toggle on when sending a file
     - Tie to start/stop, test fire, error/alarm states
-- Hardware/software: detect when door is open
+- Hardware/software: detect when door is open (Hold pin, as per [https://github.com/grbl/grbl/issues/713](https://github.com/grbl/grbl/issues/713))
