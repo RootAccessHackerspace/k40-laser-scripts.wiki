@@ -9,3 +9,6 @@ Current quick goals:
 - Hardware/software: confirm laser worms with PWM
 - Misc: replace water & hook up to tube
 - Hardware: clean & lube tracks
+- Software: Have laser relay only toggle on when sending a file
+    - Tie to start/stop, test fire, error/alarm states
+- Hardware/software: detect when door is open
