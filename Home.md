@@ -1,6 +1,7 @@
 Welcome to the k40-laser-scripts wiki!
 
 Current quick goals:
+- [ ] Hardware: HIGH PRIORITY - Fix the power adapter in the back (it was arcing when the motors drew too much power)
 - [ ] Hardware: Reconnect hard reset for GRBL board
 - [x] Software: remove all traces of authentication procedures in `remove-security` branch
 - [x] Software: merge `remove-security` branch back into `master`/`dev`
