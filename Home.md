@@ -7,7 +7,7 @@ Current quick goals:
 - [x] Software: merge `remove-security` branch back into `master`/`dev`
 - [ ] Hardware: mount boards
 - [ ] Hardware: cleanup wiring
-- [ ] Hardware/software: confirm laser works with PWM
+- [x] Hardware/software: confirm laser works with PWM
 - [ ] Misc: replace water & hook up to tube
 - [ ] Hardware: clean & lube tracks
 - [ ] Software: Have laser relay only toggle on when sending a file
